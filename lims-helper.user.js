@@ -1360,4 +1360,3 @@
     if (document.body) boot();
     else window.addEventListener('DOMContentLoaded', boot, { once: true });
 })();
-//（注：内容由AI生成）
